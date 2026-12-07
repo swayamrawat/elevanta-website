@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SmartBiz Manager by Elevanta helps small retailers manage inventory, sales and customer records.">
+  <title>SmartBiz Manager | Elevanta</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #121a2e;
+      --panel2: #18233b;
+      --text: #f4f7ff;
+      --muted: #aab6cc;
+      --accent: #7c9cff;
+      --accent2: #55d6be;
+      --line: rgba(255,255,255,.1);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at 80% 0%, #1b2b50 0, transparent 32%), var(--bg);
+      color: var(--text); line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1080px, 92%); margin: auto; }
+    header { padding: 22px 0; border-bottom: 1px solid var(--line); }
+    nav { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { font-weight: 800; letter-spacing: .3px; font-size: 1.1rem; }
+    .brand span { color: var(--accent2); }
+    .navlinks { display: flex; gap: 22px; color: var(--muted); font-size: .92rem; }
+    .navlinks a:hover { color: var(--text); }
+    .hero { padding: 86px 0 72px; display: grid; grid-template-columns: 1.2fr .8fr; gap: 46px; align-items: center; }
+    .eyebrow { color: var(--accent2); font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.6rem); line-height: 1.04; letter-spacing: -2px; margin: 14px 0 20px; }
+    h1 em { color: var(--accent); font-style: normal; }
+    .lead { color: var(--muted); font-size: 1.1rem; max-width: 610px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .btn { display: inline-block; padding: 12px 19px; border-radius: 10px; font-weight: 750; background: var(--accent); color: #081020; }
+    .btn.secondary { color: var(--text); background: transparent; border: 1px solid var(--line); }
+    .mock {
+      background: linear-gradient(145deg, #1a2948, #10182a); border: 1px solid var(--line);
+      border-radius: 22px; padding: 22px; box-shadow: 0 24px 70px rgba(0,0,0,.28);
+    }
+    .mocktop { display: flex; justify-content: space-between; color: var(--muted); font-size: .8rem; margin-bottom: 20px; }
+    .mock h3 { margin: 0 0 4px; font-size: 1.25rem; }
+    .mock p { margin: 0; color: var(--muted); font-size: .85rem; }
+    .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 18px 0; }
+    .stat { padding: 15px; border-radius: 13px; background: rgba(255,255,255,.055); border: 1px solid var(--line); }
+    .stat strong { display: block; font-size: 1.4rem; }
+    .stat small { color: var(--muted); }
+    .stock { padding: 14px; background: rgba(85,214,190,.09); border: 1px solid rgba(85,214,190,.22); border-radius: 12px; color: #b8f5e9; font-size: .9rem; }
+    section { padding: 64px 0; }
+    .section-head { max-width: 650px; margin-bottom: 28px; }
+    h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.15; margin: 8px 0 12px; }
+    .section-head p, .card p { color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+    .icon { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 11px; background: var(--panel2); color: var(--accent2); font-size: 1.2rem; margin-bottom: 14px; }
+    .card h3 { margin: 0 0 8px; }
+    .band { background: linear-gradient(110deg, rgba(124,156,255,.13), rgba(85,214,190,.08)); border-block: 1px solid var(--line); }
+    .bandinner { display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .band p { color: var(--muted); margin-bottom: 0; }
+    .price { font-size: 1.6rem; font-weight: 800; color: var(--accent2); white-space: nowrap; }
+    .contactbox { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
+    footer { padding: 25px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; padding-top: 58px; }
+      .cards { grid-template-columns: 1fr; }
+      .navlinks { gap: 12px; font-size: .82rem; }
+      .bandinner { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 430px) { .navlinks a:nth-child(2) { display: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#">ELEVANTA<span>.</span></a>
+      <div class="navlinks">
+        <a href="#features">Features</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow">Smarter management. Better business.</div>
+        <h1>Run your shop.<br><em>Not the paperwork.</em></h1>
+        <p class="lead">Meet SmartBiz Manager — a simple business management platform designed to help small retailers keep track of inventory, sales and customer records in one place.</p>
+        <div class="actions">
+          <a class="btn" href="#contact">Explore SmartBiz</a>
+          <a class="btn secondary" href="#features">See features</a>
+        </div>
+      </div>
+      <div class="mock" aria-label="Illustrative SmartBiz dashboard preview">
+        <div class="mocktop"><span>SMARTBIZ / OVERVIEW</span><span>● Demo preview</span></div>
+        <h3>Your business at a glance</h3>
+        <p>A clear view of everyday operations</p>
+        <div class="stats">
+          <div class="stat"><strong>Sales</strong><small>Daily sales tracking</small></div>
+          <div class="stat"><strong>Stock</strong><small>Inventory overview</small></div>
+          <div class="stat"><strong>Customers</strong><small>Customer records</small></div>
+          <div class="stat"><strong>Insights</strong><small>Business summaries</small></div>
+        </div>
+        <div class="stock">↗ Smart alerts help you notice low stock and act sooner.</div>
+      </div>
+    </div>
+
+    <section id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">What you can do</div>
+          <h2>Everyday tools, all in one place.</h2>
+          <p>Spend less time managing scattered records and more time serving customers.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="icon">▦</div><h3>Inventory tracking</h3><p>Keep product and stock information organised, with low-stock alerts.</p></article>
+          <article class="card"><div class="icon">₹</div><h3>Sales & billing</h3><p>Record sales and monitor business activity from a single dashboard.</p></article>
+          <article class="card"><div class="icon">✦</div><h3>Smart insights</h3><p>Use clear summaries and AI-powered insights to support better decisions.</p></article>
+          <article class="card"><div class="icon">♙</div><h3>Customer records</h3><p>Maintain customer details and keep important information easy to find.</p></article>
+          <article class="card"><div class="icon">◎</div><h3>Simple experience</h3><p>A straightforward interface designed with small retailers in mind.</p></article>
+          <article class="card"><div class="icon">अ</div><h3>Language friendly</h3><p>Planned regional language support to make the platform more accessible.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="benefits">
+      <div class="wrap bandinner">
+        <div>
+          <div class="eyebrow">Built for small retailers</div>
+          <h2>More clarity. Less daily hassle.</h2>
+          <p>Bring key business tasks together, reduce manual errors and make more informed decisions.</p>
+        </div>
+        <div class="price">Affordable plans<br><span style="font-size:.82rem;color:var(--muted);font-weight:500">Plans can be tailored to your needs</span></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contactbox">
+          <div class="eyebrow">Take the next step</div>
+          <h2>Make business management simpler.</h2>
+          <p class="lead">Interested in SmartBiz Manager? Get in touch to learn more or discuss a product demo.</p>
+          <p><strong>Elevanta · SmartBiz Manager</strong></p>
+          <p style="color:var(--muted);margin-bottom:0">Before publishing, add your real business email, phone number or social media link here.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">© 2026 Elevanta. SmartBiz Manager — Smarter Management, Better Business.</div></footer>
+</body>
+</html>
